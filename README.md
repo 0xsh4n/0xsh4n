@@ -149,24 +149,8 @@ A selection of tools, experiments and research projects. Check each repository f
 - **[Bug bounty methodology](https://0xsh4n.github.io/bugbounty-methodology)** — testing checklist and field reference.
 - **[H4CK3R M4P](https://0xsh4n.github.io/hacker-map)** — security intelligence and research dashboard.
 
-## `$ git log --oneline`
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=0xsh4n&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00d4aa&icon_color=00d4aa&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xsh4n&layout=compact&hide_border=true&bg_color=0d1117&title_color=00d4aa&text_color=c9d1d9&langs_count=6" alt="Most used languages" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=0xsh4n&hide_border=true&background=0D1117&ring=00D4AA&fire=00D4AA&currStreakLabel=00D4AA&sideLabels=C9D1D9&dates=7D8590" alt="GitHub contribution streak" />
-</div>
-
----
-
-<div align="center">
-
 ```bash
 shan@0xsh4n:~$ echo "Stay curious. Keep breaking things. Build better."
-Stay curious. Keep breaking things. Build better.
 
 shan@0xsh4n:~$ _
 ```
