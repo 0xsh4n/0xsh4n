@@ -189,17 +189,6 @@ This is an active research and learning area alongside my core application secur
 - **[Bug bounty methodology](https://0xsh4n.github.io/bugbounty-methodology)** — testing checklist and field reference.
 - **[H4CK3R M4P](https://0xsh4n.github.io/hacker-map)** — security intelligence and research dashboard.
 
-## `root@0xsh4n:~# git status --short`
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=0xsh4n&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FF3B45&icon_color=E32636&text_color=D6D6D6&rank_icon=github" alt="GitHub statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xsh4n&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=FF3B45&text_color=D6D6D6&langs_count=6" alt="Most used languages"/>
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com?user=0xsh4n&hide_border=true&background=0D0D0D&ring=E32636&fire=FF3B45&currStreakLabel=FF3B45&sideLabels=D6D6D6&dates=888888" alt="GitHub contribution streak"/>
-
-</div>
-
 ## `root@0xsh4n:~# ./system-monitor`
 
 <div align="center">
