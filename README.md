@@ -204,6 +204,8 @@ This is an active research and learning area alongside my core application secur
 <div align="center">
 
 ```text
+<div align="center">
+
 [ SYSTEM MESSAGE ]
 Stay curious. Keep breaking things. Build better.
 
